@@ -2,8 +2,7 @@
 
 **What 110,000 Olist marketplace orders reveal about reviews, pricing, and customer trust.**
 
-🔗 **Live dashboard:** <STREAMLIT_URL>  
-📓 **Notebook:** [`notebooks/01_data_exploration.ipynb`](notebooks/01_data_exploration.ipynb)
+**Live dashboard:** https://marketplace-customer-risk-prediction-cw9dk4lxfbo25ysqphtezy.streamlit.app/
 
 ---
 
